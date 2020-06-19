@@ -1,5 +1,5 @@
 
-![image](https://github.com/Dhabbah/Hack-A-Roo-Fall2019/blob/master/00_00_00-00_00_30.gif?raw=true)
+![image](https://github.com/Dhabbah/Hack-A-Roo-Fall2019/blob/master/00_00_00-00_00_30.gif)
 
 
 
