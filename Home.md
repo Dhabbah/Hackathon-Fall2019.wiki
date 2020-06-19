@@ -1,8 +1,7 @@
+# UMKC Hack-A-Roo Project: CampusConnectionDeck
 <p align="center">
 <img src="https://github.com/Dhabbah/Hack-A-Roo-Fall2019/blob/master/00_00_00-00_00_30.gif" width="40%">
 </p>
-
-# UMKC Hack-A-Roo Project: CampusConnectionDeck
 
 ## Team: ABKP
 
